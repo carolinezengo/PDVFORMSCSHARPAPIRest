@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|c:\\users\\pc\\source\\repos\\formsapi\\formsapi\\servicos\\autenticar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\servicos\\autenticar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|c:\\users\\pc\\source\\repos\\formsapi\\formsapi\\servicos\\autorizacaoapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\servicos\\autorizacaoapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|c:\\users\\pc\\source\\repos\\formsapi\\formsapi\\metodos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\metodos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|c:\\users\\pc\\source\\repos\\formsapi\\formsapi\\frmpdv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\frmpdv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|c:\\users\\pc\\source\\repos\\formsapi\\formsapi\\entidades\\pedidoentidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\entidades\\pedidoentidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|C:\\Users\\PC\\source\\repos\\FORMSAPI\\formsapi\\frmpdv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\frmpdv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|C:\\Users\\PC\\source\\repos\\FORMSAPI\\formsapi\\frmcadastrocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\frmcadastrocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|c:\\users\\pc\\source\\repos\\formsapi\\formsapi\\entidades\\pedidoitementidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\entidades\\pedidoitementidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|c:\\users\\pc\\source\\repos\\formsapi\\formsapi\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0E025E8-7BBF-4D66-AF2F-9042E01711D5}|FORMSAPI\\FORMSAPI.csproj|solutionrelative:formsapi\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 190,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AutorizacaoAPI.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Servicos\\AutorizacaoAPI.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\Servicos\\AutorizacaoAPI.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Servicos\\AutorizacaoAPI.cs",
+              "RelativeToolTip": "FORMSAPI\\Servicos\\AutorizacaoAPI.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:18:51.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Autenticar.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Servicos\\Autenticar.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\Servicos\\Autenticar.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Servicos\\Autenticar.cs",
+              "RelativeToolTip": "FORMSAPI\\Servicos\\Autenticar.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:18:47.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Metodos\\Cliente.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\Metodos\\Cliente.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Metodos\\Cliente.cs",
+              "RelativeToolTip": "FORMSAPI\\Metodos\\Cliente.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:18:33.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmMenu.cs",
+              "RelativeToolTip": "FORMSAPI\\FrmMenu.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAawBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T23:33:46.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoItemEntidade.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Entidades\\PedidoItemEntidade.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\Entidades\\PedidoItemEntidade.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Entidades\\PedidoItemEntidade.cs",
+              "RelativeToolTip": "FORMSAPI\\Entidades\\PedidoItemEntidade.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:58:24.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmPDV.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmPDV.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\FrmPDV.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmPDV.cs",
+              "RelativeToolTip": "FORMSAPI\\FrmPDV.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAmwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:28:32.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmCadastroCliente.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmCadastroCliente.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\FrmCadastroCliente.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmCadastroCliente.cs [Projeto]",
+              "RelativeToolTip": "FORMSAPI\\FrmCadastroCliente.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:27:25.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmPDV.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmPDV.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\FrmPDV.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\FrmPDV.cs [Projeto]",
+              "RelativeToolTip": "FORMSAPI\\FrmPDV.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:26:44.354Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PedidoEntidade.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Entidades\\PedidoEntidade.cs",
+              "RelativeDocumentMoniker": "FORMSAPI\\Entidades\\PedidoEntidade.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\FORMSAPI\\FORMSAPI\\Entidades\\PedidoEntidade.cs",
+              "RelativeToolTip": "FORMSAPI\\Entidades\\PedidoEntidade.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:18:18.111Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 53,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
